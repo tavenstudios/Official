@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06070b">
+
+<!-- GOOGLE SEARCH CONSOLE VERIFICATION
+     Google Search Console verification tag (added). Verification is complete only after Google confirms it. -->
+<meta name="google-site-verification" content="LztnSZdFNu5KIEXzYXwwXwzX9maGGApm1V679RWZkdU">
+
+<title>TAVEN STUDIOS | Ideas into Reality</title>
+<meta name="description" content="TAVEN STUDIOS is a technology and creative development studio that turns ideas into websites, digital experiences and software.">
+<link rel="canonical" href="https://tavenstudios.github.io/">
+<meta property="og:title" content="TAVEN STUDIOS | Ideas into Reality">
+<meta property="og:description" content="Websites, digital experiences and software from TAVEN STUDIOS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tavenstudios.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238b7bff'/%3E%3Cpath d='M14 18h36v8H36v22h-8V26H14z' fill='white'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"TAVEN STUDIOS","url":"https://tavenstudios.github.io/","description":"TAVEN STUDIOS is a technology and creative development studio that turns ideas into websites, digital experiences and software.","email":"tavenstudios@gmail.com","telephone":"+917047997110"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #06070b;
+    --surface: #0d0f16;
+    --surface-2: #121520;
+    --ink: #f4f6fb;
+    --text: #b7bfcd;
+    --muted: #81899b;
+    --line: rgba(255,255,255,.08);
+    --line-strong: rgba(255,255,255,.14);
+    --violet: #8b7bff;
+    --teal: #5eead4;
+    --grad: linear-gradient(120deg, #8b7bff 0%, #5eead4 100%);
+    --ease: cubic-bezier(.2, .7, .1, 1);
+    --radius: 22px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+  body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+  img, svg { display: block; max-width: 100%; }
+  ::selection { background: rgba(139,123,255,.4); color: #fff; }
+  :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 8px; }
+  h1, h2, h3 { color: var(--ink); letter-spacing: -.035em; line-height: 1.04; font-weight: 700; overflow-wrap: anywhere; }
+  .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .wrap { width: min(1180px, 100% - 44px); margin-inline: auto; position: relative; z-index: 1; }
+  section { position: relative; padding: clamp(84px, 11vw, 140px) 0; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #b4aaff; margin-bottom: 18px; }
+  .eyebrow::before { content: ""; width: 24px; height: 1px; background: var(--grad); }
+  .lead { font-size: clamp(1.02rem, 1.6vw, 1.15rem); color: var(--muted); max-width: 600px; }
+  .skip { position: absolute; left: -999px; top: 10px; z-index: 100; background: #fff; color: #000; padding: 10px 14px; border-radius: 10px; font-weight: 600; }
+  .skip:focus { left: 12px; }
+
+  /* Spotlight that follows the pointer (desktop) */
+  .spotlight { position: fixed; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 30%), rgba(139,123,255,.09), transparent 45%); }
+  .progress { position: fixed; top: 0; left: 0; height: 2px; width: 100%; background: var(--grad); transform-origin: 0 50%; transform: scaleX(0); z-index: 60; }
+
+  /* Buttons */
+  .btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 52px; padding: 0 26px; border-radius: 14px; font-size: .95rem; font-weight: 600; border: 1px solid transparent; transition: transform .35s var(--ease), box-shadow .35s, background .35s, border-color .35s; }
+  .btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.35) 50%, transparent 70%); transform: translateX(-120%); transition: transform .9s var(--ease); pointer-events: none; }
+  .btn:hover::after { transform: translateX(120%); }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: scale(.98); }
+  .btn-primary { background: var(--grad); color: #07080c; box-shadow: 0 14px 34px -14px rgba(139,123,255,.7); }
+  .btn-primary:hover { box-shadow: 0 18px 40px -12px rgba(139,123,255,.85); }
+  .btn-ghost { background: rgba(255,255,255,.03); color: var(--ink); border-color: var(--line-strong); }
+  .btn-ghost:hover { background: rgba(255,255,255,.07); }
+  .btn-wa { background: #16a34a; color: #fff; }
+  .btn-wa:hover { background: #15803d; }
+  .full { width: 100%; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+
+  /* Header */
+  header.top { position: sticky; top: 0; z-index: 50; background: rgba(6,7,11,.72); backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); border-bottom: 1px solid var(--line); }
+  .nav { height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); letter-spacing: .02em; }
+  .logo { width: 32px; height: 32px; border-radius: 10px; background: var(--grad); color: #07080c; display: grid; place-items: center; font-weight: 800; box-shadow: 0 8px 22px -8px rgba(139,123,255,.8); }
+  nav ul { display: flex; gap: 4px; list-style: none; }
+  nav a { display: block; font-size: .9rem; color: var(--muted); padding: 8px 13px; border-radius: 10px; transition: color .25s, background .25s; }
+  nav a:hover, nav a.active { color: var(--ink); background: rgba(255,255,255,.07); }
+  .menu-btn { display: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(255,255,255,.04); color: var(--ink); cursor: pointer; position: relative; }
+  .menu-btn span { position: absolute; left: 13px; right: 13px; height: 1.5px; background: var(--ink); transition: transform .35s var(--ease), opacity .25s; }
+  .menu-btn span:nth-child(1) { top: 15px; } .menu-btn span:nth-child(2) { top: 21px; } .menu-btn span:nth-child(3) { top: 27px; }
+  .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+  .mobile-nav { display: none; position: absolute; top: 66px; left: 0; right: 0; background: #0a0c12; border-bottom: 1px solid var(--line); padding: 12px 22px 20px; }
+  .mobile-nav.open { display: block; }
+  .mobile-nav a { display: block; padding: 14px 4px; font-size: 1.05rem; color: var(--ink); border-bottom: 1px solid var(--line); }
+
+  /* Hero */
+  .hero { min-height: calc(100vh - 66px); min-height: calc(100svh - 66px); display: flex; align-items: center; padding: clamp(56px, 9vw, 110px) 0; overflow: hidden; isolation: isolate; }
+  .aurora { position: absolute; inset: -30% -10%; z-index: -1; pointer-events: none; filter: blur(80px); opacity: .75; background: conic-gradient(from 200deg at 60% 45%, rgba(139,123,255,.25), rgba(94,234,212,.14), transparent 30%, rgba(139,123,255,.18), transparent 75%); animation: spin 34s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .hero-grid { display: grid; grid-template-columns: 1.02fr .98fr; gap: clamp(36px, 6vw, 80px); align-items: center; }
+  .hero h1 { font-size: clamp(2.9rem, 7.6vw, 5.6rem); font-weight: 800; letter-spacing: -.045em; line-height: .98; margin-bottom: 24px; }
+  .hero h1 span { display: block; }
+  .hero .lead { font-size: clamp(1.05rem, 1.8vw, 1.22rem); color: #c3cad7; max-width: 520px; }
+  .rise { opacity: 0; transform: translateY(18px); animation: rise 1s var(--ease) forwards; }
+  .rise.d1 { animation-delay: .12s; } .rise.d2 { animation-delay: .24s; } .rise.d3 { animation-delay: .36s; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+
+  /* Idea sketch (interactive hero card) */
+  .idea { position: relative; padding: clamp(22px, 3vw, 30px); border-radius: var(--radius); background: linear-gradient(170deg, rgba(255,255,255,.05), rgba(255,255,255,.012)); border: 1px solid var(--line-strong); box-shadow: 0 40px 90px -40px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.05); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+  .idea label { display: block; font-size: .85rem; font-weight: 600; color: var(--ink); margin-bottom: 10px; }
+  .idea textarea { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: #080a10; border: 1px solid var(--line-strong); border-radius: 14px; padding: 14px 16px; resize: none; min-height: 72px; }
+  .idea textarea:focus { outline: none; border-color: var(--violet); box-shadow: 0 0 0 4px rgba(139,123,255,.16); }
+  .idea textarea::placeholder { color: #5b6276; }
+  .types { display: flex; gap: 8px; margin: 14px 0 16px; flex-wrap: wrap; }
+  .type { flex: 1 1 auto; min-height: 42px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--muted); font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; transition: all .3s var(--ease); }
+  .type:hover { color: var(--ink); }
+  .type[aria-checked="true"] { background: rgba(139,123,255,.16); border-color: rgba(139,123,255,.55); color: #d8d2ff; }
+  .mock { margin: 0 0 18px; border-radius: 16px; overflow: hidden; background: #0a0c12; border: 1px solid var(--line); box-shadow: 0 24px 50px -28px rgba(0,0,0,.9); }
+  .mock-bar { display: flex; align-items: center; gap: 6px; padding: 12px 14px; border-bottom: 1px solid var(--line); background: #0d1017; }
+  .mock-bar i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.2); }
+  .mock-bar span { margin-left: 10px; font-size: .75rem; color: var(--muted); background: #080a10; padding: 3px 10px; border-radius: 999px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mock-body { padding: 26px 22px 24px; min-height: 210px; display: flex; flex-direction: column; justify-content: center; gap: 14px; background: radial-gradient(90% 80% at 0% 0%, rgba(139,123,255,.18), transparent 60%), radial-gradient(70% 70% at 100% 100%, rgba(94,234,212,.12), transparent 60%); }
+  .mock-title { font-size: clamp(1.4rem, 3.4vw, 1.9rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; color: var(--ink); overflow-wrap: anywhere; }
+  .mock-sk { display: grid; gap: 8px; }
+  .mock-sk b { display: block; height: 8px; border-radius: 6px; background: rgba(255,255,255,.12); width: 88%; }
+  .mock-sk b.s { width: 60%; }
+  .mock-cta { display: inline-block; width: 120px; height: 34px; border-radius: 10px; background: var(--grad); opacity: .9; }
+  .mock.app .mock-body { flex-direction: row; flex-wrap: wrap; align-items: stretch; }
+  .mock.app .mock-title { width: 100%; }
+  .mock.app .mock-sk { display: none; }
+  .mock.app .mock-cta { width: 100%; height: 40px; }
+  .mock.exp .mock-title { font-size: clamp(1.9rem, 5vw, 2.8rem); }
+  .idea .note { margin-top: 14px; font-size: .82rem; color: var(--muted); }
+  .form-status { min-height: 1.3em; margin-top: 10px; font-size: .88rem; color: #86efac; }
+  .form-status.error { color: #fca5a5; }
+
+  /* Trust strip */
+  .strip { border-block: 1px solid var(--line); background: var(--surface); padding: 22px 0; }
+  .strip-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 34px; font-size: .92rem; color: var(--muted); font-weight: 500; }
+  .strip-row span::before { content: "◆  "; color: #5b6276; font-size: .7em; }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(40px, 7vw, 90px); align-items: center; }
+  .about h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); margin-bottom: 22px; }
+  .about p + p { margin-top: 16px; }
+  .facts { display: grid; gap: 14px; }
+  .fact { padding: 22px 24px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); transition: border-color .35s, transform .35s var(--ease); }
+  .fact:hover { border-color: rgba(139,123,255,.4); transform: translateX(6px); }
+  .fact b { display: block; color: var(--ink); font-size: 1.02rem; margin-bottom: 4px; }
+  .fact span { font-size: .93rem; color: var(--muted); }
+
+  /* Section heads */
+  .sec-head { max-width: 680px; margin-bottom: 56px; }
+  .sec-head h2 { font-size: clamp(2.1rem, 5vw, 3.4rem); margin-bottom: 16px; }
+  .sec-head.center { margin-inline: auto; text-align: center; }
+  .sec-head.center .lead { margin-inline: auto; }
+
+  /* Services bento */
+  .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+  .cell { position: relative; overflow: hidden; padding: 30px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); transition: border-color .4s, transform .5s var(--ease); }
+  .cell::before { content: ""; position: absolute; inset: 0; background: radial-gradient(360px circle at var(--x, 50%) var(--y, 0%), rgba(139,123,255,.16), transparent 60%); opacity: 0; transition: opacity .4s; pointer-events: none; }
+  .cell:hover { border-color: rgba(139,123,255,.4); transform: translateY(-4px); }
+  .cell:hover::before { opacity: 1; }
+  .c3 { grid-column: span 3; } .c2 { grid-column: span 2; } .c4 { grid-column: span 4; }
+  .cell .ico { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; background: rgba(139,123,255,.14); color: #c4b5fd; font-weight: 800; margin-bottom: 26px; }
+  .cell h3 { font-size: 1.28rem; margin-bottom: 10px; }
+  .cell p { color: var(--muted); font-size: .96rem; }
+
+  /* Process */
+  .timeline { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; list-style: none; }
+  .timeline::before { content: ""; position: absolute; top: 19px; left: 5%; right: 5%; height: 1px; background: var(--line-strong); }
+  .timeline li { position: relative; padding-top: 58px; }
+  .timeline .dot { position: absolute; top: 4px; left: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--bg); border: 1px solid var(--line-strong); display: grid; place-items: center; }
+  .timeline .dot::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--grad); }
+  .timeline h3 { font-size: 1.18rem; margin-bottom: 8px; }
+  .timeline p { color: var(--muted); font-size: .95rem; padding-right: 10px; }
+
+  /* Work */
+  .work { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .project { position: relative; border-radius: 26px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); display: flex; flex-direction: column; transition: border-color .4s, transform .6s var(--ease), box-shadow .6s; }
+  .project:hover { border-color: rgba(139,123,255,.4); transform: translateY(-6px); box-shadow: 0 40px 80px -36px rgba(139,123,255,.45); }
+  .showcase { position: relative; height: 240px; padding: 22px; border-bottom: 1px solid var(--line); overflow: hidden; }
+  .showcase.v1 { background: radial-gradient(90% 90% at 10% 0%, rgba(139,123,255,.5), transparent 60%), #0b0d14; }
+  .showcase.v2 { background: radial-gradient(90% 90% at 90% 0%, rgba(94,234,212,.42), transparent 60%), #0b0d14; }
+  .win { position: absolute; left: 14%; right: 14%; top: 22%; bottom: -10%; border-radius: 16px 16px 0 0; background: rgba(9,11,17,.85); border: 1px solid rgba(255,255,255,.14); padding: 16px; transition: transform .8s var(--ease); }
+  .project:hover .win { transform: translateY(-8px); }
+  .win i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,.22); margin-right: 5px; }
+  .win strong { display: block; margin-top: 16px; font-size: clamp(1.1rem, 2.4vw, 1.45rem); color: var(--ink); letter-spacing: -.02em; line-height: 1.1; }
+  .win b { display: block; height: 8px; border-radius: 6px; background: rgba(255,255,255,.12); margin-top: 12px; width: 80%; }
+  .win b.s { width: 50%; }
+  .info { padding: 30px 32px 34px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .info .num { font-size: .72rem; font-weight: 700; letter-spacing: .16em; color: #b4aaff; }
+  .info h3 { font-size: 1.6rem; }
+  .info p { color: var(--muted); }
+  .info .btn { align-self: flex-start; margin-top: auto; }
+
+  /* Innovation */
+  .innov { display: grid; grid-template-columns: 1.2fr .8fr; gap: 20px; }
+  .canvas { position: relative; overflow: hidden; border-radius: 28px; padding: clamp(30px, 5vw, 48px); background: linear-gradient(140deg, rgba(139,123,255,.2), rgba(94,234,212,.08) 60%, rgba(255,255,255,.01)); border: 1px solid rgba(139,123,255,.28); min-height: 360px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .canvas::before { content: ""; position: absolute; inset: 0; background: radial-gradient(420px circle at var(--x, 70%) var(--y, 20%), rgba(255,255,255,.16), transparent 55%); pointer-events: none; transition: background .2s; }
+  .canvas h3 { font-size: clamp(2rem, 4.4vw, 2.8rem); margin-bottom: 12px; position: relative; }
+  .canvas p { color: #cdd3de; max-width: 520px; position: relative; }
+  .badge { position: relative; align-self: flex-start; margin-bottom: 18px; padding: 6px 13px; border-radius: 999px; font-size: .74rem; font-weight: 700; letter-spacing: .08em; background: rgba(255,255,255,.1); color: var(--ink); border: 1px solid rgba(255,255,255,.14); }
+  .status-list { display: grid; gap: 14px; align-content: start; }
+  .status { padding: 26px 28px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); }
+  .status h3 { font-size: 1.05rem; margin-bottom: 14px; }
+  .status ul { list-style: none; display: grid; gap: 10px; }
+  .status li { position: relative; padding-left: 22px; color: var(--text); font-size: .95rem; }
+  .status li::before { content: ""; position: absolute; left: 0; top: .6em; width: 9px; height: 9px; border-radius: 50%; background: var(--grad); }
+  .status.plan li::before { background: transparent; border: 1px solid var(--muted); }
+
+  /* Testimonials */
+  .quote { max-width: 860px; margin: 0 auto; text-align: center; padding: clamp(36px, 6vw, 60px); border-radius: 30px; background: linear-gradient(170deg, rgba(255,255,255,.05), rgba(255,255,255,.01)); border: 1px solid var(--line); position: relative; }
+  .quote::before { content: "“"; position: absolute; top: 6px; left: 50%; transform: translateX(-50%); font-size: 6rem; line-height: 1; font-family: Georgia, serif; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .quote p { position: relative; font-size: clamp(1.1rem, 2.4vw, 1.45rem); color: var(--ink); line-height: 1.55; margin: 20px 0 26px; font-weight: 500; }
+  .quote cite { font-style: normal; font-size: .92rem; color: var(--muted); }
+  .quote cite a { color: #c4b5fd; text-decoration: underline; text-underline-offset: 4px; }
+  .more { text-align: center; margin-top: 26px; color: var(--muted); }
+  .more a { color: #c4b5fd; font-weight: 600; }
+
+  /* FAQ */
+  .faq { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
+  .faq details { border-radius: 18px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); transition: border-color .3s; }
+  .faq details[open] { border-color: rgba(139,123,255,.35); }
+  .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 18px; color: var(--ink); font-weight: 600; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; width: 30px; height: 30px; flex: 0 0 auto; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.06); color: #c4b5fd; font-size: 1.1rem; transition: transform .4s var(--ease); }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq details p { color: var(--muted); margin-top: 12px; }
+
+  /* Contact */
+  .contact { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(40px, 6vw, 72px); align-items: start; }
+  .contact-list { list-style: none; margin-top: 30px; display: grid; gap: 12px; }
+  .contact-list a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 20px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); transition: border-color .3s, transform .4s var(--ease); }
+  .contact-list a:hover { border-color: rgba(139,123,255,.45); transform: translateX(6px); }
+  .contact-list small { display: block; font-size: .7rem; letter-spacing: .14em; color: var(--muted); font-weight: 700; }
+  .contact-list .v { color: var(--ink); font-weight: 600; overflow-wrap: anywhere; }
+  .form { padding: clamp(24px, 4vw, 36px); border-radius: 26px; background: var(--surface); border: 1px solid var(--line); display: grid; gap: 16px; }
+  .field { display: grid; gap: 8px; }
+  .field label { font-size: .86rem; font-weight: 600; color: var(--ink); }
+  .field input, .field select, .field textarea { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: #080a10; border: 1px solid var(--line-strong); border-radius: 14px; padding: 13px 15px; min-height: 50px; appearance: none; transition: border-color .25s, box-shadow .25s; }
+  .field select option { background: #080a10; }
+  .field textarea { min-height: 110px; resize: vertical; }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--violet); box-shadow: 0 0 0 4px rgba(139,123,255,.15); }
+  .field ::placeholder, .field input::placeholder, .field textarea::placeholder { color: #5b6276; }
+  .note { font-size: .84rem; color: var(--muted); }
+
+  /* Footer */
+  footer { position: relative; z-index: 1; border-top: 1px solid var(--line); padding: 56px 0 36px; background: var(--surface); }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 26px; }
+  .foot strong { color: var(--ink); font-size: 1.05rem; }
+  .foot p { margin-top: 6px; font-size: .92rem; }
+  .foot-links { list-style: none; display: flex; flex-wrap: wrap; gap: 18px; }
+  .foot-links a { color: var(--muted); transition: color .2s; }
+  .foot-links a:hover { color: var(--ink); }
+  .foot .copy { width: 100%; border-top: 1px solid var(--line); padding-top: 22px; font-size: .84rem; color: #6b7280; }
+
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+  .reveal.in { opacity: 1; transform: none; }
+  .d1 { transition-delay: .1s; } .d2 { transition-delay: .2s; } .d3 { transition-delay: .3s; }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    nav ul, .nav > .btn { display: none; }
+    .menu-btn { display: block; }
+    .hero-grid, .about, .innov, .work, .contact { grid-template-columns: 1fr; }
+    .timeline { grid-template-columns: 1fr 1fr; row-gap: 36px; }
+    .timeline::before { display: none; }
+    .c3, .c2, .c4 { grid-column: span 3; }
+  }
+  @media (max-width: 600px) {
+    .wrap { width: calc(100% - 32px); }
+    .actions .btn { width: 100%; }
+    .bento { grid-template-columns: 1fr; }
+    .c3, .c2, .c4 { grid-column: auto; }
+    .timeline { grid-template-columns: 1fr; }
+    .showcase { height: 210px; }
+    .info { padding: 24px; }
+    .foot { flex-direction: column; }
+  }
+
+  /* Meo chat */
+  .meo-fab { position: fixed; right: 20px; bottom: 20px; z-index: 46; display: flex; align-items: center; gap: 10px; padding: 9px 18px 9px 9px; border-radius: 999px; background: #11131b; border: 1px solid var(--line-strong); color: var(--ink); font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; box-shadow: 0 16px 36px -14px rgba(0,0,0,.85); transition: transform .3s var(--ease), border-color .3s; }
+  .meo-fab:hover { transform: translateY(-2px); border-color: rgba(139,123,255,.5); }
+  .meo-avatar { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--grad); color: #07080c; font-weight: 800; position: relative; flex: 0 0 auto; }
+  .meo-avatar::after { content: ""; position: absolute; right: 0; bottom: 0; width: 9px; height: 9px; border-radius: 50%; background: #4ade80; border: 2px solid #11131b; }
+  .meo-panel { position: fixed; padding: 0; margin: 0; right: 20px; bottom: 86px; z-index: 47; width: min(370px, calc(100vw - 24px)); height: min(540px, calc(100svh - 120px)); display: flex; flex-direction: column; border-radius: 20px; background: #0e1017; border: 1px solid var(--line-strong); box-shadow: 0 34px 70px -24px rgba(0,0,0,.9); overflow: hidden; opacity: 0; transform: translateY(16px) scale(.98); transform-origin: bottom right; pointer-events: none; transition: opacity .4s var(--ease), transform .4s var(--ease); }
+  .meo-panel.open { opacity: 1; transform: none; pointer-events: auto; }
+  .meo-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  .meo-head strong { display: block; color: var(--ink); font-size: .96rem; }
+  .meo-head small { color: #4ade80; font-size: .78rem; }
+  .meo-close { margin-left: auto; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line-strong); background: transparent; color: var(--ink); cursor: pointer; }
+  .meo-body { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; background: #0a0c12; }
+  .msg { max-width: 84%; padding: 10px 14px; border-radius: 16px; font-size: .92rem; line-height: 1.5; animation: rise .4s var(--ease) forwards; }
+  .msg.bot { background: #171a24; color: #e5e8ef; border: 1px solid var(--line); border-bottom-left-radius: 6px; align-self: flex-start; }
+  .msg.user { background: var(--grad); color: #07080c; font-weight: 500; border-bottom-right-radius: 6px; align-self: flex-end; }
+  .typing { align-self: flex-start; display: flex; gap: 5px; padding: 13px 15px; background: #171a24; border: 1px solid var(--line); border-radius: 16px; }
+  .typing i { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); animation: blink 1.2s infinite; }
+  .typing i:nth-child(2) { animation-delay: .2s; } .typing i:nth-child(3) { animation-delay: .4s; }
+  @keyframes blink { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 16px; background: #0e1017; border-top: 1px solid var(--line); }
+  .chip { padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(139,123,255,.35); background: transparent; color: #c4b5fd; font: inherit; font-size: .8rem; font-weight: 600; cursor: pointer; transition: background .2s; }
+  .chip:hover { background: rgba(139,123,255,.12); }
+  .meo-form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--line); background: #0e1017; }
+  .meo-form input { flex: 1; min-width: 0; font: inherit; font-size: 16px; color: var(--ink); background: #080a10; border: 1px solid var(--line-strong); border-radius: 999px; padding: 11px 15px; }
+  .meo-form input:focus { outline: none; border-color: var(--violet); }
+  .meo-form input::placeholder { color: #5b6276; }
+  .meo-form button { width: 46px; height: 46px; border-radius: 50%; border: 0; background: var(--grad); color: #07080c; font-size: 1rem; cursor: pointer; flex: 0 0 auto; }
+  @media (max-width: 600px) {
+    .meo-fab { right: 14px; bottom: 16px; }
+    .meo-fab .label { display: none; }
+    .meo-panel { right: 12px; left: 12px; width: auto; bottom: 84px; height: min(500px, calc(100svh - 150px)); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+    .reveal, .rise { opacity: 1; transform: none; }
+    .spotlight { display: none; }
+  }
+
+  /* ===== v4: smoothness, performance and signature details ===== */
+  section { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+  .aurora { filter: none; inset: -20% -10%; opacity: 1; background: radial-gradient(40% 40% at 25% 30%, rgba(139,123,255,.26), transparent 70%), radial-gradient(35% 35% at 82% 62%, rgba(94,234,212,.14), transparent 70%); animation: drift 24s ease-in-out infinite alternate; }
+  @keyframes drift { from { transform: translate3d(0,0,0) scale(1); } to { transform: translate3d(-3%, 2%, 0) scale(1.06); } }
+
+  /* Reveals use the translate property so hover transforms never conflict */
+  .reveal { opacity: 0; translate: 0 28px; transition: opacity 1.1s var(--ease), translate 1.1s var(--ease); }
+  .reveal.in { opacity: 1; translate: 0 0; }
+
+  /* Word-by-word headline reveal */
+  .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .06em; margin-bottom: -.06em; }
+  .w > span { display: inline-block; translate: 0 110%; transition: translate 1.1s var(--ease) calc(var(--i, 0) * 70ms); }
+  .loaded .hero .w > span { translate: 0 0; }
+  .reveal.in .w > span { translate: 0 0; }
+
+  /* Scroll-driven reveals where the browser supports them */
+  @keyframes revealIn { from { opacity: 0; translate: 0 36px; } to { opacity: 1; translate: 0 0; } }
+  @keyframes wordIn { from { translate: 0 110%; } to { translate: 0 0; } }
+  .tl main section:not(.hero) .reveal { opacity: 1; translate: none; transition: none; animation: revealIn linear both; animation-timeline: view(); animation-range: entry 0% entry 38%; }
+  .tl main section:not(.hero) .reveal .w > span { transition: none; animation: wordIn linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
+
+  /* Ticker strip */
+  .strip { overflow: hidden; }
+  .strip .wrap { width: 100%; max-width: none; margin: 0; }
+  .strip-row.marquee { display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 0; width: max-content; animation: marq 38s linear infinite; }
+  .strip-row.marquee span { padding: 0 18px; white-space: nowrap; }
+  .strip-row.marquee span::before { content: none; }
+  .strip-row.marquee span::after { content: "◆"; margin-left: 36px; color: #3d4352; font-size: .7em; }
+  @keyframes marq { to { transform: translate3d(-50%, 0, 0); } }
+
+  /* Magnetic buttons */
+  .btn-primary, .btn-ghost { transition: transform .35s var(--ease), box-shadow .35s, background .35s, border-color .35s; }
+
+  /* Cursor ring (desktop) */
+  .cursor { position: fixed; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(255,255,255,.55); pointer-events: none; z-index: 80; mix-blend-mode: difference; transition: scale .4s var(--ease), background .4s, border-color .4s; will-change: transform; }
+  .cursor.big { scale: 1.9; background: rgba(255,255,255,.92); border-color: transparent; }
+
+  /* Lighter effects on phones for buttery scrolling */
+  @media (max-width: 760px) {
+    header.top { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(6,7,11,.96); }
+    .idea, .cell, .project, .canvas, .quote { backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .cursor { display: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; translate: none; }
+    .w > span { translate: 0 0 !important; transition: none !important; }
+    .strip-row.marquee { animation: none; }
+    .aurora { animation: none; }
+    .cursor { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="spotlight" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a href="#home" class="brand" aria-label="TAVEN STUDIOS home"><span class="logo">T</span> TAVEN STUDIOS</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#innovation">Innovation</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#work">Our Work</a>
+    <a href="#innovation">Innovation</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="home" style="padding-top:clamp(56px,9vw,110px);">
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow rise">Technology &amp; creative development</span>
+        <h1 class="rise d1">Ideas into <span class="grad">reality.</span></h1>
+        <p class="lead rise d2">TAVEN is a technology and creative development studio that turns ideas into websites, digital experiences and innovative projects.</p>
+        <div class="actions rise d3">
+          <a href="#work" class="btn btn-primary">Explore our work</a>
+          <a href="#contact" class="btn btn-ghost">Contact us</a>
+        </div>
+      </div>
+
+      <div class="idea rise d2" aria-label="Idea sketch">
+        <label for="ideaInput">Describe something you want to build</label>
+        <textarea id="ideaInput" maxlength="120" rows="2" placeholder="e.g. A booking page for my yoga studio"></textarea>
+        <div class="types" role="radiogroup" aria-label="Type of project">
+          <button class="type" type="button" data-type="web" role="radio" aria-checked="true">Website</button>
+          <button class="type" type="button" data-type="app" role="radio" aria-checked="false">App</button>
+          <button class="type" type="button" data-type="exp" role="radio" aria-checked="false">Experience</button>
+        </div>
+        <div class="mock web" id="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span>yourbrand.com</span></div>
+          <div class="mock-body">
+            <p class="mock-title" id="mockTitle">Your idea appears here</p>
+            <div class="mock-sk"><b></b><b class="s"></b></div>
+            <span class="mock-cta"></span>
+          </div>
+        </div>
+        <button class="btn btn-primary full" id="ideaSend" type="button">Send this idea on WhatsApp</button>
+        <p class="form-status" id="ideaStatus" role="status" aria-live="polite"></p>
+        <p class="note">This is a visual sketch only. We will talk through the details with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <div class="strip" aria-label="What we do">
+    <div class="wrap strip-row">
+      <span>Websites</span><span>UI/UX Design</span><span>Software</span><span>Digital experiences</span><span>Creative technology</span>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap about">
+      <div class="reveal">
+        <span class="eyebrow">About TAVEN</span>
+        <h2>Transforming ideas into <span class="grad">working products.</span></h2>
+        <p class="lead">TAVEN STUDIOS exists to transform ideas into reality through technology, creativity and digital development. We focus on clean design, reliable code and clear communication from the first conversation to launch.</p>
+      </div>
+      <div class="facts">
+        <div class="fact reveal"><b>Websites for businesses and creators</b><span>Clear, fast pages that represent you well.</span></div>
+        <div class="fact reveal d1"><b>UI/UX design with clarity</b><span>Interfaces that feel simple and natural to use.</span></div>
+        <div class="fact reveal d2"><b>Custom software and creative tech</b><span>Tools and experiments built for real use.</span></div>
+        <div class="fact reveal d3"><b>Open communication</b><span>You know where your project stands at every step.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Services</span>
+        <h2>What we <span class="grad">build.</span></h2>
+        <p class="lead">Five core services, combined to suit each project.</p>
+      </div>
+      <div class="bento">
+        <article class="cell c3 reveal"><div class="ico">W</div><h3>Website Development</h3><p>Fast, responsive websites that represent your brand well on every screen.</p></article>
+        <article class="cell c3 reveal d1"><div class="ico">U</div><h3>UI/UX Design</h3><p>Clean interfaces that are simple, intuitive and easy to navigate.</p></article>
+        <article class="cell c2 reveal"><div class="ico">S</div><h3>Software Development</h3><p>Custom tools and applications built for reliability.</p></article>
+        <article class="cell c2 reveal d1"><div class="ico">D</div><h3>Digital Experiences</h3><p>Engaging pages that tell your story clearly.</p></article>
+        <article class="cell c2 reveal d2"><div class="ico">C</div><h3>Creative Technology</h3><p>New ideas that combine design and engineering.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">How we work</span>
+        <h2>From idea to <span class="grad">launch.</span></h2>
+        <p class="lead">A clear four-step process, so you always know where your project stands.</p>
+      </div>
+      <ol class="timeline">
+        <li class="reveal"><span class="dot"></span><h3>Idea</h3><p>We learn your goals, your audience and what success looks like.</p></li>
+        <li class="reveal d1"><span class="dot"></span><h3>Design</h3><p>We shape layouts and interactions you can review before we build.</p></li>
+        <li class="reveal d2"><span class="dot"></span><h3>Build</h3><p>We develop clean, fast and responsive code that is easy to maintain.</p></li>
+        <li class="reveal d3"><span class="dot"></span><h3>Launch</h3><p>We publish your site and stay in touch after go-live.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Our Work -->
+  <section id="work" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Our work</span>
+        <h2>Live <span class="grad">projects.</span></h2>
+        <p class="lead">Websites we have designed and built for real clients.</p>
+      </div>
+      <div class="work">
+        <article class="project reveal">
+          <div class="showcase v1" aria-hidden="true">
+            <div class="win"><i></i><i></i><i></i><strong>Swaroop<br>Ashray</strong><b></b><b class="s"></b></div>
+          </div>
+          <div class="info">
+            <span class="num">PROJECT 01</span>
+            <h3>Swaroop Ashray Homestay</h3>
+            <p>A website developed for Swaroop Ashray Homestay to establish its professional digital presence.</p>
+            <a class="btn btn-primary" href="https://tavenstudios.github.io/Swarup-Ashray-homestayofficial/" target="_blank" rel="noopener noreferrer">Visit live website ↗</a>
+          </div>
+        </article>
+        <article class="project reveal d1">
+          <div class="showcase v2" aria-hidden="true">
+            <div class="win"><i></i><i></i><i></i><strong>Musicvillia<br>Studios</strong><b></b><b class="s"></b></div>
+          </div>
+          <div class="info">
+            <span class="num">PROJECT 02</span>
+            <h3>Musicvillia Studios</h3>
+            <p>A website developed for Musicvillia Studios to showcase its recording studio and online presence.</p>
+            <a class="btn btn-primary" href="https://tavenstudios.github.io/Musicvilliastudiosofficial/" target="_blank" rel="noopener noreferrer">Visit live website ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Innovation -->
+  <section id="innovation" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Innovation &amp; research</span>
+        <h2>Exploring what <span class="grad">comes next.</span></h2>
+        <p class="lead">Our concepts and experiments, kept separate from finished work.</p>
+      </div>
+      <div class="innov">
+        <div class="canvas reveal" id="canvas">
+          <span class="badge">CONCEPT · IN DEVELOPMENT</span>
+          <h3>TAVEN Canvas</h3>
+          <p>An ongoing innovation concept exploring new ways to turn ideas into visual, interactive work. Details will be shared as the project develops.</p>
+        </div>
+        <div class="status-list">
+          <div class="status plan reveal d1">
+            <h3>Ongoing experiments</h3>
+            <ul><li>TAVEN Canvas concept</li><li>Interactive interface explorations</li></ul>
+          </div>
+          <div class="status reveal d2">
+            <h3>Completed client websites</h3>
+            <ul><li>Swaroop Ashray Homestay</li><li>Musicvillia Studios</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="reviews" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Client testimonials</span>
+        <h2>What our clients <span class="grad">say.</span></h2>
+      </div>
+      <figure class="quote reveal">
+        <p>"Really happy with the website they made for me! It looks clean, professional, and loads fast. They understood exactly what I wanted, communicated well throughout, and delivered on time. Highly recommend them if you need a website made."</p>
+        <cite>Swaroop Ashray Homestay · <a href="https://tavenstudios.github.io/Swarup-Ashray-homestayofficial/" target="_blank" rel="noopener noreferrer">View project</a></cite>
+      </figure>
+      <!--
+        ADD GENUINE REVIEWS HERE. Copy this block for each real review, using only the client's own words and name, with their permission.
+
+        <figure class="quote reveal">
+          <p>"Client's exact words go here."</p>
+          <cite>Client Name · <a href="PROJECT_URL" target="_blank" rel="noopener noreferrer">View project</a></cite>
+        </figure>
+      -->
+      <p class="more">Have you worked with TAVEN? <a href="mailto:tavenstudios@gmail.com?subject=Feedback%20for%20TAVEN%20STUDIOS">Share your experience</a></p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Common <span class="grad">questions.</span></h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>How do I start a project with TAVEN?</summary>
+          <p>Describe your idea above, send it on WhatsApp, or use the contact form. We will reply to talk through your goals and next steps.</p>
+        </details>
+        <details>
+          <summary>What kinds of work do you do?</summary>
+          <p>We build websites, UI/UX designs, digital experiences, custom software and creative technology projects.</p>
+        </details>
+        <details>
+          <summary>Do you work with small businesses?</summary>
+          <p>Yes. Our recent projects include a homestay and a recording studio, and we are happy to discuss projects of any size.</p>
+        </details>
+        <details>
+          <summary>How much does a project cost, and how long does it take?</summary>
+          <p>Both depend on the scope of your project, so we do not publish fixed figures. Send us your idea and we will share an estimate.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="padding-top:0;">
+    <div class="wrap contact">
+      <div class="reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's build something <span class="grad">real.</span></h2>
+        <p class="lead">Tell us your idea and we will help you shape it.</p>
+        <ul class="contact-list">
+          <li><a href="mailto:tavenstudios@gmail.com"><span><small>EMAIL</small><span class="v">tavenstudios@gmail.com</span></span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="tel:+917047997110"><span><small>PHONE</small><span class="v">+91 7047997110</span></span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://wa.me/917047997110" target="_blank" rel="noopener noreferrer"><span><small>WHATSAPP</small><span class="v">Message us directly</span></span><span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <form class="form reveal d1" id="inquiry" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="service">Service needed</label>
+          <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <option>Website Development</option>
+            <option>UI/UX Design</option>
+            <option>Software Development</option>
+            <option>Digital Experiences</option>
+            <option>Creative Technology</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Tell us about your idea</label>
+          <textarea id="message" name="message" placeholder="A few lines about your project" required></textarea>
+        </div>
+        <button class="btn btn-wa" type="submit">Send inquiry on WhatsApp</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="note">Your message opens in WhatsApp so you can review it before sending. Nothing is stored on this website.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<button class="meo-fab" id="meoFab" aria-expanded="false" aria-controls="meoPanel">
+  <span class="meo-avatar">M</span><span class="label">Chat with Meo</span>
+</button>
+
+<section class="meo-panel" id="meoPanel" aria-label="Chat with Meo" role="dialog">
+  <header class="meo-head">
+    <span class="meo-avatar">M</span>
+    <div><strong>Meo</strong><small>TAVEN assistant · Online</small></div>
+    <button class="meo-close" id="meoClose" aria-label="Close chat">✕</button>
+  </header>
+  <div class="meo-body" id="meoBody" aria-live="polite"></div>
+  <div class="chips" id="meoChips"></div>
+  <form class="meo-form" id="meoForm" autocomplete="off">
+    <input id="meoInput" type="text" placeholder="Ask Meo anything…" aria-label="Message to Meo" maxlength="300">
+    <button type="submit" aria-label="Send">➤</button>
+  </form>
+</section>
+
+
+
+
+
+
+
+
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <strong>TAVEN STUDIOS</strong>
+      <p>Ideas into reality.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="#innovation">Innovation</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="mailto:tavenstudios@gmail.com">Email</a></li>
+      <li><a href="tel:+917047997110">Call</a></li>
+    </ul>
+    <p class="copy">© 2026 TAVEN STUDIOS. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(pointer: fine)').matches;
+
+  // Progress bar
+  const bar = document.getElementById('progress');
+  const updateProgress = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+  };
+  addEventListener('scroll', updateProgress, { passive: true });
+  updateProgress();
+
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  const setMenu = open => {
+    mobileNav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  menuBtn.addEventListener('click', () => setMenu(!mobileNav.classList.contains('open')));
+  mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  // Active nav link
+  const navLinks = [...document.querySelectorAll('header a[href^="#"]')];
+  const sectionObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => sectionObs.observe(s));
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+
+  // Pointer spotlight (desktop) and card glow
+  if (fine && !reduce) {
+    const spot = document.querySelector('.spotlight');
+    let raf = null, mx = 0, my = 0;
+    addEventListener('pointermove', e => {
+      mx = e.clientX; my = e.clientY;
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        spot.style.setProperty('--mx', mx + 'px');
+        spot.style.setProperty('--my', my + 'px');
+        raf = null;
+      });
+    }, { passive: true });
+    document.querySelectorAll('.cell, .canvas').forEach(card => {
+      card.addEventListener('pointermove', e => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--x', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--y', (e.clientY - r.top) + 'px');
+      });
+    });
+  }
+
+  // Idea sketch: the mock-up updates as the visitor types
+  const ideaInput = document.getElementById('ideaInput');
+  const mock = document.getElementById('mock');
+  const mockTitle = document.getElementById('mockTitle');
+  const ideaStatus = document.getElementById('ideaStatus');
+  const typeLabels = { web: 'Website', app: 'App', exp: 'Digital experience' };
+  let currentType = 'web';
+  ideaInput.addEventListener('input', () => {
+    const v = ideaInput.value.trim();
+    mockTitle.textContent = v || 'Your idea appears here';
+    ideaStatus.textContent = '';
+  });
+  document.querySelectorAll('.type').forEach(btn => btn.addEventListener('click', () => {
+    currentType = btn.dataset.type;
+    document.querySelectorAll('.type').forEach(b => b.setAttribute('aria-checked', b === btn));
+    mock.className = 'mock ' + currentType;
+  }));
+  document.getElementById('ideaSend').addEventListener('click', () => {
+    const v = ideaInput.value.trim();
+    if (!v) {
+      ideaStatus.textContent = 'Describe your idea first, then send it.';
+      ideaStatus.classList.add('error');
+      ideaInput.focus();
+      return;
+    }
+    ideaStatus.classList.remove('error');
+    ideaStatus.textContent = 'Opening WhatsApp with your idea…';
+    const text = `Hello TAVEN STUDIOS,\n\nI'd like to discuss a ${typeLabels[currentType]}.\n\nIdea: ${v}`;
+    window.open(`https://wa.me/917047997110?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+  });
+
+  // Inquiry form: opens WhatsApp with the message filled in. No backend.
+  document.getElementById('inquiry').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target;
+    const name = f.name.value.trim();
+    const service = f.service.value;
+    const message = f.message.value.trim();
+    const st = document.getElementById('formStatus');
+    if (!name || !service || !message) {
+      st.textContent = 'Please add your name, a service and a short message.';
+      st.classList.add('error');
+      return;
+    }
+    st.classList.remove('error');
+    st.textContent = 'Opening WhatsApp with your message…';
+    const text = `Hello TAVEN STUDIOS,\n\nName: ${name}\nService: ${service}\n\n${message}`;
+    window.open(`https://wa.me/917047997110?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+  });
+
+  /* ---------- Meo: TAVEN assistant (rule-based, runs in the browser, no AI service) ---------- */
+  const meoBody = document.getElementById('meoBody');
+  const meoChips = document.getElementById('meoChips');
+  const meoPanel = document.getElementById('meoPanel');
+  const meoFab = document.getElementById('meoFab');
+  const meoForm = document.getElementById('meoForm');
+  const meoInput = document.getElementById('meoInput');
+  const meoState = { name: "", topic: "", started: false, misses: 0 };
+
+  // Facts Meo may share. Only information published on this site belongs here.
+  const FACTS = {
+    about: "TAVEN STUDIOS is a technology and creative development studio. We turn ideas into websites, digital experiences and innovative projects.",
+    services: "We offer Website Development, UI/UX Design, Software Development, Digital Experiences and Creative Technology.",
+    projects: "We have built two live websites: Swaroop Ashray Homestay and Musicvillia Studios. Both links are in the Our Work section.",
+    process: "We work in four steps: Idea, Design, Build and Launch. You can review the design before we build, and we keep in touch after launch.",
+    canvas: "TAVEN Canvas is an ongoing innovation concept for turning ideas into visual, interactive work. It is still in development, not a finished product.",
+    testimonials: "Our published client review so far is from Swaroop Ashray Homestay, who praised the clean design, fast loading and on-time delivery.",
+    contact: "You can reach us at tavenstudios@gmail.com, call +91 7047997110, or message us on WhatsApp at wa.me/917047997110.",
+    start: "To start a project, describe your idea in the contact form below or send it on WhatsApp. We will reply to talk through your goals."
+  };
+  const NO_DETAIL = "I don't have that detail, and I'd rather not guess. Our team can answer it accurately on WhatsApp (+91 7047997110) or at tavenstudios@gmail.com.";
+  const MISSES = [
+    "I'm not sure I understood that. I can help with our services, projects, how we work, TAVEN Canvas or how to contact us.",
+    "Could you say that another way? You can ask about services, projects, the process or contact details.",
+    "I don't have an answer for that yet. Try asking about our services or projects, or just tell me how you're feeling."
+  ];
+
+  const topicReply = (key, extra) => { meoState.topic = key; return extra ? [FACTS[key], extra] : [FACTS[key]]; };
+  const hi = () => meoState.name ? " " + meoState.name : "";
+
+  // Rules are checked in order. The first match wins.
+  const RULES = [
+    { re: /\b(thanks|thank you|thx|appreciate it)\b/, reply: () => ["You're welcome! Is there anything else I can help you with?"] },
+    { re: /\b(bye|goodbye|see you|good night)\b/, reply: () => ["Goodbye! You can always come back. For a quick reply, email tavenstudios@gmail.com."] },
+    { re: /who are you|your name|what are you|are you (a )?(bot|robot|ai|human|real)/, reply: () => ["I'm Meo, TAVEN STUDIOS' website assistant. I'm an automated assistant, not a person, and I answer using information about TAVEN."] },
+    { re: /what can you do|what do you know|help me|options/, reply: () => ["I can tell you about our services, projects, process, TAVEN Canvas and how to contact us. You can also tell me how you're feeling."] },
+    { re: /\b(sad|unhappy|upset|lonely|depressed|crying|hurt|miserable|feel down)\b/, reply: () => ["I'm sorry you're feeling this way. It's okay to feel that. Would you like to talk about it, or should I tell you about what we do?"] },
+    { re: /\b(frustrat\w*|angry|annoy\w*|irritat\w*|broken|not working|doesn't work|stuck|useless|fed up)\b/, reply: () => ["That sounds really frustrating, and I'm sorry. Let's sort it out. If it's urgent, our team is quickest on WhatsApp at +91 7047997110."] },
+    { re: /\b(worried|worry|anxious|nervous|scared|afraid|stressed|concerned)\b/, reply: () => ["It's completely normal to feel unsure. We take things one step at a time, and nothing is final until you approve it. What's on your mind?"] },
+    { re: /\b(confused|don't understand|do not understand|unclear|lost|no idea|not sure)\b/, reply: () => ["No problem, let me make it simpler. What would you like to know: our services, our projects, or how to start?"] },
+    { re: /\b(excited|amazing|awesome|can't wait|wow|love it)\b/, reply: () => ["That's wonderful energy! Let's turn that idea into something real. Tell me a little about it."] },
+    { re: /\b(happy|glad|great|nice|wonderful|pleased)\b/, reply: () => ["That's lovely to hear! How can I help you today?"] },
+    { re: /^(hi+|hello|hey+|hola|namaste|yo|good (morning|afternoon|evening))\b/, reply: () => [`Hi${hi()}! I'm Meo, TAVEN's assistant. I can tell you about our services, projects or how to start. What would you like to know?`] },
+    { re: /how are you|how r u|how's it going|hows it going|what's up|whats up/, reply: () => ["I'm doing well, thanks for asking! How are you feeling today?"] },
+    { re: /\b(start|begin|hire|order|get started|work with|interested)\b/, reply: () => topicReply("start") },
+    { re: /\b(price|prices|pricing|cost|how much|budget|quote|estimate|how long|timeline|deadline)\b/, reply: () => ["Pricing and timelines depend on each project, so I don't have fixed figures to share.", NO_DETAIL] },
+    { re: /\b(process|how do you work|steps|how it works|workflow)\b/, reply: () => topicReply("process") },
+    { re: /\b(canvas|innovation|experiment|research|concept)\b/, reply: () => topicReply("canvas") },
+    { re: /\b(review|reviews|testimonial|feedback|rating)\b/, reply: () => topicReply("testimonials") },
+    { re: /\b(project|projects|portfolio|example|examples|homestay|musicvillia|swaroop|website)\b/, reply: () => topicReply("projects") },
+    { re: /\b(service|services|offer|develop|software|ui|ux|design)\b/, reply: () => topicReply("services") },
+    { re: /\b(contact|phone|call|email|whatsapp|number|reach)\b/, reply: () => topicReply("contact") },
+    { re: /\b(about|taven|studio|company|who)\b/, reply: () => topicReply("about") },
+    { re: /^(yes|yeah|yep|sure|ok|okay|more|tell me more|go on)\b/, reply: () => meoState.topic ? [FACTS[meoState.topic]] : ["What would you like to know about? Our services, our projects or how to start?"] }
+  ];
+
+  function meoReply(raw) {
+    const lower = raw.toLowerCase().replace(/\u2019/g, "'");
+    // Learn the visitor's name from phrases like "my name is Asha" (capitalised names only)
+    const nameMatch = raw.match(/\b(?:my name is|i am|i'm|im|call me)\s+([A-Z][a-z]{1,15})\b/);
+    const notNames = ["Sad", "Happy", "Good", "Fine", "Okay", "Ok", "Tired", "Bored", "Confused", "Worried", "Angry", "Excited", "Great", "Glad"];
+    if (nameMatch && !notNames.includes(nameMatch[1])) {
+      meoState.name = nameMatch[1];
+      return [`Nice to meet you, ${meoState.name}! How can I help you today?`];
+    }
+    for (const rule of RULES) {
+      if (rule.re.test(lower)) return rule.reply();
+    }
+    const line = MISSES[meoState.misses % MISSES.length];
+    meoState.misses++;
+    return [line];
+  }
+
+  // Text is inserted with textContent, so visitor input can never run as code
+  function addMsg(text, who) {
+    const d = document.createElement('div');
+    d.className = 'msg ' + who;
+    d.textContent = text;
+    meoBody.appendChild(d);
+    meoBody.scrollTop = meoBody.scrollHeight;
+  }
+
+  // Bot replies queue up, so quick messages never talk over each other
+  let meoQueue = Promise.resolve();
+  function botSay(lines) {
+    lines.forEach(line => {
+      meoQueue = meoQueue.then(() => new Promise(resolve => {
+        const t = document.createElement('div');
+        t.className = 'typing';
+        t.innerHTML = '<i></i><i></i><i></i>';
+        meoBody.appendChild(t);
+        meoBody.scrollTop = meoBody.scrollHeight;
+        setTimeout(() => { t.remove(); addMsg(line, 'bot'); resolve(); }, reduce ? 0 : Math.min(900, 350 + line.length * 5));
+      }));
+    });
+  }
+
+  function setChips(labels) {
+    meoChips.innerHTML = '';
+    labels.forEach(label => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip';
+      b.textContent = label;
+      b.addEventListener('click', () => meoSend(label));
+      meoChips.appendChild(b);
+    });
+  }
+
+  function meoSend(text) {
+    const clean = String(text || '').replace(/\s+/g, ' ').trim().slice(0, 300);
+    if (!clean) return;
+    addMsg(clean, 'user');
+    try {
+      botSay(meoReply(clean));
+    } catch (err) {
+      botSay(["Sorry, something went wrong on my side. Please try again, or message the team on WhatsApp at +91 7047997110."]);
+    }
+  }
+
+  function openMeo() {
+    meoPanel.classList.add('open');
+    meoFab.setAttribute('aria-expanded', 'true');
+    if (!meoState.started) {
+      meoState.started = true;
+      setChips(['Our services', 'Our projects', 'How to start', 'Contact us']);
+      botSay(["Hi, I'm Meo, TAVEN's assistant. I can answer questions about our services, projects and how to start. How are you feeling today?"]);
+    }
+    setTimeout(() => meoInput.focus(), 350);
+  }
+  function closeMeo() {
+    meoPanel.classList.remove('open');
+    meoFab.setAttribute('aria-expanded', 'false');
+  }
+
+  meoFab.addEventListener('click', () => meoPanel.classList.contains('open') ? closeMeo() : openMeo());
+  document.getElementById('meoClose').addEventListener('click', closeMeo);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMeo(); });
+  meoForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = meoInput.value;
+    meoInput.value = '';
+    meoSend(v);
+  });
+
+
+
+
+
+  // ---------- v4: signature motion (progressive, no libraries) ----------
+  const tl = !!(window.CSS && CSS.supports && CSS.supports('animation-timeline: view()'));
+  if (tl) document.documentElement.classList.add('tl');
+
+  // Split headings into words for the staggered reveal
+  const splitWords = el => {
+    let i = 0;
+    const walk = node => {
+      [...node.childNodes].forEach(n => {
+        if (n.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(part => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+            const w = document.createElement('span'); w.className = 'w';
+            const s = document.createElement('span'); s.textContent = part;
+            s.style.setProperty('--i', i++);
+            w.appendChild(s); frag.appendChild(w);
+          });
+          n.replaceWith(frag);
+        } else if (n.nodeType === 1) walk(n);
+      });
+    };
+    walk(el);
+  };
+  document.querySelectorAll('main h1, main h2').forEach(splitWords);
+  requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('loaded')));
+
+  // Reveal on scroll for browsers without scroll-driven animations
+  const revealIO = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => {
+    if (reduce) el.classList.add('in');
+    else if (!tl) revealIO.observe(el);
+  });
+
+  // Ticker: duplicate the row for a seamless loop
+  const strip = document.querySelector('.strip-row');
+  if (strip && !reduce) { strip.innerHTML += strip.innerHTML; strip.classList.add('marquee'); }
+
+  // Magnetic buttons (desktop)
+  if (fine && !reduce) {
+    document.querySelectorAll('.btn-primary, .btn-ghost').forEach(b => {
+      b.addEventListener('pointermove', e => {
+        const r = b.getBoundingClientRect();
+        b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.16}px, ${(e.clientY - r.top - r.height / 2) * 0.22}px)`;
+      });
+      b.addEventListener('pointerleave', () => { b.style.transform = ''; });
+    });
+
+    // Cursor ring that eases behind the pointer
+    const ring = document.createElement('div');
+    ring.className = 'cursor';
+    document.body.appendChild(ring);
+    let cx = -100, cy = -100, tx = -100, ty = -100;
+    addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; }, { passive: true });
+    const tickRing = () => {
+      cx += (tx - cx) * 0.2; cy += (ty - cy) * 0.2;
+      ring.style.transform = `translate3d(${cx - 17}px, ${cy - 17}px, 0)`;
+      requestAnimationFrame(tickRing);
+    };
+    tickRing();
+    document.querySelectorAll('a, button, select, textarea, input, .cell, .project, .canvas').forEach(el => {
+      el.addEventListener('pointerenter', () => ring.classList.add('big'));
+      el.addEventListener('pointerleave', () => ring.classList.remove('big'));
+    });
+  }
+</script>
+
+</body>
+</html>
